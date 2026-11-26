@@ -185,6 +185,37 @@ overflow-y: hidden;
     width: 80px;
 }
 
+.om {
+       display: flex;
+     flex-direction: row;
+    width: 400px;
+    position: relative; 
+}
+
+.om1 {
+top: 250px;
+left: 50px;
+}
+
+.om1 img {
+    width: 300px;
+}
+
+.om2 {
+    top: 200px;
+    left: 50px;
+    width: 200px;
+}
+
+.om3 {
+    top: 0px;
+    left: 250px;
+}
+
+.om3 img {
+    width: 150px;
+}
+
 .photoboothcontainer {
     display: flex;
     flex-direction: row;
