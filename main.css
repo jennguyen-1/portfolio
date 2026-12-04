@@ -300,6 +300,26 @@ left: 50px;
     top: 20px;
 }
 
+.aug {
+    display: flex;
+    flex-direction: row;
+    width: 330px;
+    position: relative;
+    margin-left: 0px
+}
+
+.aug1 {
+    left: 0;
+    top: 150px;
+}
+
+.aug1 img {
+    width: 250px;
+}
+
+.aug2 {
+    top: 100px;
+}
 
 .a {
     display: flex;
