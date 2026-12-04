@@ -110,7 +110,7 @@ overflow-y: hidden;
     background-color: rgb(255, 255, 255);
     height: 721px;
     max-height:721px;
-    width: 8300px;
+    width: 9000px;
 }
 
 
@@ -119,11 +119,11 @@ overflow-y: hidden;
     padding-bottom: 15px;
     display: flex;
     flex-direction: row;
-    background-color: rgb(255, 255, 255);
+    /* background-color: rgb(255, 255, 255); */
     height: 721px;
     max-height:721px;
     /* change width when updating site */
-    width: 10100px;
+    width: 12000px;
     overflow-y: hidden;
 }
 
@@ -132,7 +132,7 @@ overflow-y: hidden;
 }
 
 .intro {
-    background-color: rgb(255, 255, 255);
+    /* background-color: rgb(255, 255, 255); */
     display: flex;
     flex-direction: row;
     width: 640px;
@@ -272,15 +272,15 @@ left: 50px;
 .rejewelry {
     display: flex;
     flex-direction: row;
-    width: 300px;
+    width: 730px;
     position: relative;
-    margin-left: 50px
+    margin-left:0px;
 
 }
 
 .rejewelry1 {
-    left: 0;
-    top: 70px;
+    left: 460px;
+    top: 0px;
 }
 
 .rejewelry1 img {
@@ -289,15 +289,24 @@ left: 50px;
 
 .rejewelry2 {
     left: 0;
-    top: 350px;
+    top: 60px;
 }
 
 .rejewelry2 img {
-    width: 200px;
+    width: 440px;
 }
 
 .rejewelry3 {
     top: 20px;
+}
+
+.rejewelry4 {
+    left: 460px;
+    top: 280px;
+}
+
+.rejewelry4 img {
+    width: 200px;
 }
 
 .aug {
@@ -310,7 +319,7 @@ left: 50px;
 
 .aug1 {
     left: 0;
-    top: 150px;
+    top: 130px;
 }
 
 .aug1 img {
@@ -318,14 +327,36 @@ left: 50px;
 }
 
 .aug2 {
-    top: 100px;
+    top: 90px;
+}
+
+.sept {
+    display: flex;
+    flex-direction: row;
+    width: 360px;
+    position: relative;
+    margin-left: 0px
+}
+
+.sept1 {
+    left: 0;
+    top: 190px;
+}
+
+.sept1 img {
+    width: 300px;
+}
+
+.sept2 {
+    left: -120px;
+    top: 620px;
 }
 
 .a {
     display: flex;
     flex-direction: row;
     width: 830px;
-    background-color: rgb(255, 255, 255);
+    /* background-color: rgb(255, 255, 255); */
     position: relative;
 }
 
@@ -379,8 +410,8 @@ left: 50px;
 .bglaminvite {
     display: flex;
     flex-direction: row;
-    width: 955px;
-    background-color: rgb(255, 255, 255);
+    width: 1400px;
+    /* background-color: rgb(255, 255, 255); */
     position: relative;
 }
 
@@ -403,8 +434,9 @@ left: 50px;
 }
 
 .b3 {
-    left: 580px;
-    top: 240px;
+    left: 550px;
+    top: 250px;
+    z-index: 10;
 }
 
 .b3 img {
@@ -426,8 +458,8 @@ left: 50px;
 }
 
 .b6 {
-    left: 800px;
-    top: 500px;
+    left: 830px;
+    top: 420px;
 }
 
 .b6 img {
@@ -435,8 +467,27 @@ left: 50px;
 }
 
 .b7 {
-    left: 800px;
-    top: 473px;
+    left: 1000px;
+    top: 270px;
+}
+
+.b8 {
+    left: 780px;
+    top: 200px;
+}
+
+.b8 img {
+    width: 200px;
+}
+
+.b9 {
+    left: 1000px;
+    top: 300px;
+    z-index: 1;
+}
+
+.b9 img {
+    width: 200px;
 }
 
 .ceverythingisglam {
@@ -445,7 +496,7 @@ left: 50px;
     width: 1010px;
     /* background-color: rgb(179, 45, 45); */
     position: relative;
-    margin-left: -100px;
+    margin-left: -250px;
 }
 
 .c1 {
@@ -460,7 +511,7 @@ left: 50px;
 
 .c2 {
     left: -80px;
-    top: 50px;
+    top: 0px;
     z-index: 0;
 }
 
@@ -470,7 +521,7 @@ left: 50px;
 
 .c3 {
     left: 160px;
-    top: 320px;
+    top: 260px;
 }
 
 .c4 {
@@ -510,7 +561,7 @@ left: 50px;
     display: flex;
     flex-direction: row;
     width: 600px;
-    background-color: rgb(255, 255, 255);
+    /* background-color: rgb(255, 255, 255); */
     position: relative;
     margin-left: 0px;
 }
@@ -690,7 +741,6 @@ left: 50px;
     display: flex;
     flex-direction: row;
     width: 810px;
-    background-color: rgb(255, 255, 255);
     position: relative;
     margin-left: 60px;
 }
@@ -743,7 +793,6 @@ left: 50px;
     display: flex;
     flex-direction: row;
     width: 610px;
-    background-color: rgb(255, 255, 255);
     position: relative;
 }
 
@@ -898,7 +947,6 @@ left: 50px;
     display: flex;
     flex-direction: row;
     width: 500px;
-    background-color: rgb(255, 255, 255);
     position: relative;
     margin-left: 50px;
 }
