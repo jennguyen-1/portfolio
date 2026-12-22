@@ -63,7 +63,7 @@ html, body {
 
 .middle {
     flex: 1;
-    background-color: aqua;
+    /* background-color: aqua; */
     display: flex;
     flex-direction: row;
     container-type: size;
