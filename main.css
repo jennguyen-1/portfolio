@@ -104,7 +104,8 @@ html, body {
 
 .bottom p {
     position: fixed;
-    transform: scaleX(2)
+    transform: scaleX(2);
+    z-index: 2;
 }
 
 
