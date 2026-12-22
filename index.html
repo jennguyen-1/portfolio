@@ -11,670 +11,352 @@
         <link rel="icon" href="myimages/jenribbon-favicon.png">
 
 
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
     </head>
-<script type="text/javascript">
-// <![CDATA[
-var colour="#000000";
-var sparkles=120;
+ <body>
 
-/****************************
-*  Tinkerbell Magic Sparkle *
-* (c) 2005 mf2fm web-design *
-*  http://www.mf2fm.com/rv  *
-* DON'T EDIT BELOW THIS BOX *
-****************************/
-var x=ox=400;
-var y=oy=300;
-var swide=800;
-var shigh=600;
-var sleft=sdown=0;
-var tiny=new Array();
-var star=new Array();
-var starv=new Array();
-var starx=new Array();
-var stary=new Array();
-var tinyx=new Array();
-var tinyy=new Array();
-var tinyv=new Array();
+<div class="bigcontainer">
+<div class="line"></div>
+<div class="line2"></div>
+    <div class="top">
+            <div class="marqueecontainer">
+                <div class="marquee">
+                    <div class="track">
+                         <div class="content">jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    <div class="middle">
+            <div class="imagecontainer">
+                <img class="me" src="myimages/pfp-glow-lesscolors.gif"> 
+                    <div class="firsttext">
+                    <p >JEN NGUYEN</p>
+                    <p >GRAPHIC DESIGNER</p>
+                    <p>INJENSROOM.COM</p>
+                    <p><a href="mailto:jenniferphuongn@gmail.com">EMAIL</a></p>
+                        <br><br>
+                     <p >JEN NGUYEN</p>
+                    <p >GRAPHIC DESIGNER</p>
+                    <p>INJENSROOM.COM</p>
+                    <p><a href="mailto:jenniferphuongn@gmail.com">EMAIL</a></p>
 
-window.onload=function() { if (document.getElementById) {
-  var i, rats, rlef, rdow;
-  for (var i=0; i<sparkles; i++) {
-    var rats=createDiv(3, 3);
-    rats.style.visibility="hidden";
-    document.body.appendChild(tiny[i]=rats);
-    starv[i]=0;
-    tinyv[i]=0;
-    var rats=createDiv(5, 5);
-    rats.style.backgroundColor="transparent";
-    rats.style.visibility="hidden";
-    var rlef=createDiv(1, 5);
-    var rdow=createDiv(5, 1);
-    rats.appendChild(rlef);
-    rats.appendChild(rdow);
-    rlef.style.top="2px";
-    rlef.style.left="0px";
-    rdow.style.top="0px";
-    rdow.style.left="2px";
-    document.body.appendChild(star[i]=rats);
-  }
-  set_width();
-  sparkle();
-}}
-
-function sparkle() {
-  var c;
-  if (x!=ox || y!=oy) {
-    ox=x;
-    oy=y;
-    for (c=0; c<sparkles; c++) if (!starv[c]) {
-      star[c].style.left=(starx[c]=x)+"px";
-      star[c].style.top=(stary[c]=y)+"px";
-      star[c].style.clip="rect(0px, 5px, 5px, 0px)";
-      star[c].style.visibility="visible";
-      starv[c]=50;
-      break;
-    }
-  }
-  for (c=0; c<sparkles; c++) {
-    if (starv[c]) update_star(c);
-    if (tinyv[c]) update_tiny(c);
-  }
-  setTimeout("sparkle()", 40);
-}
-
-function update_star(i) {
-  if (--starv[i]==25) star[i].style.clip="rect(1px, 4px, 4px, 1px)";
-  if (starv[i]) {
-    stary[i]+=1+Math.random()*3;
-    if (stary[i]<shigh+sdown) {
-      star[i].style.top=stary[i]+"px";
-      starx[i]+=(i%5-2)/5;
-      star[i].style.left=starx[i]+"px";
-    }
-    else {
-      star[i].style.visibility="hidden";
-      starv[i]=0;
-      return;
-    }
-  }
-  else {
-    tinyv[i]=50;
-    tiny[i].style.top=(tinyy[i]=stary[i])+"px";
-    tiny[i].style.left=(tinyx[i]=starx[i])+"px";
-    tiny[i].style.width="2px";
-    tiny[i].style.height="2px";
-    star[i].style.visibility="hidden";
-    tiny[i].style.visibility="visible"
-  }
-}
-
-function update_tiny(i) {
-  if (--tinyv[i]==25) {
-    tiny[i].style.width="1px";
-    tiny[i].style.height="1px";
-  }
-  if (tinyv[i]) {
-    tinyy[i]+=1+Math.random()*3;
-    if (tinyy[i]<shigh+sdown) {
-      tiny[i].style.top=tinyy[i]+"px";
-      tinyx[i]+=(i%5-2)/5;
-      tiny[i].style.left=tinyx[i]+"px";
-    }
-    else {
-      tiny[i].style.visibility="hidden";
-      tinyv[i]=0;
-      return;
-    }
-  }
-  else tiny[i].style.visibility="hidden";
-}
-
-document.onmousemove=mouse;
-function mouse(e) {
-  set_scroll();
-  y=(e)?e.pageY:event.y+sdown;
-  x=(e)?e.pageX:event.x+sleft;
-}
-
-function set_scroll() {
-  if (typeof(self.pageYOffset)=="number") {
-    sdown=self.pageYOffset;
-    sleft=self.pageXOffset;
-  }
-  else if (document.body.scrollTop || document.body.scrollLeft) {
-    sdown=document.body.scrollTop;
-    sleft=document.body.scrollLeft;
-  }
-  else if (document.documentElement && (document.documentElement.scrollTop || document.documentElement.scrollLeft)) {
-    sleft=document.documentElement.scrollLeft;
-	sdown=document.documentElement.scrollTop;
-  }
-  else {
-    sdown=0;
-    sleft=0;
-  }
-}
-
-window.onresize=set_width;
-function set_width() {
-  if (typeof(self.innerWidth)=="number") {
-    swide=self.innerWidth;
-    shigh=self.innerHeight;
-  }
-  else if (document.documentElement && document.documentElement.clientWidth) {
-    swide=document.documentElement.clientWidth;
-    shigh=document.documentElement.clientHeight;
-  }
-  else if (document.body.clientWidth) {
-    swide=document.body.clientWidth;
-    shigh=document.body.clientHeight;
-  }
-}
-
-function createDiv(height, width) {
-  var div=document.createElement("div");
-  div.style.position="absolute";
-  div.style.height=height+"px";
-  div.style.width=width+"px";
-  div.style.overflow="hidden";
-  div.style.backgroundColor=colour;
-  return (div);
-}
-// ]]>
-</script>
-
-    <body>
-
-<div id="container" class="outercontainer">
-    <div class="container">
-    <div class="marqueecontainer">
-<div class="marquee">
-  <div class="track">
-    <div class="content">jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ jen's portfolio  ݁⋆⭒˚.⋆ injensroom.com  ݁⋆⭒˚.⋆ </div>
-  </div>
-</div>
-</div>
-
-<div class="maincontentcontainer">
-    
-        <div class="intro">
-            <div class= "item intro1">
-            <img src="myimages/babymecomputer_01.jpg">
+                     <br><br>
+                     <p >JEN NGUYEN</p>
+                    <p >GRAPHIC DESIGNER</p>
+                    <p>INJENSROOM.COM</p>
+                    <p><a href="mailto:jenniferphuongn@gmail.com">EMAIL</a></p>
+                    </div>
             </div>
 
-            <div class="item intro2">
-                <p class="welcome">Jen Nguyen
-                </p>
+            <div class="imagecontainer">
+                <img src="myimages/om-mollyosda-print.jpg">
+                <div class="hovertext">
+                    <div class="titlecontainer">
+                    <p class="title"><span>LECTURE SERIES POSTER</span></p>
+                    </div>
+                    <div class="bodycontainer">
+                    <p class="bodytext"><span>Print and digital poster for </span><span><a href="https://www.mollysoda.exposed/" target="_blank">Molly Soda</a>'s lecture, presented by VCUarts GDES</span><span><a href="https://objectsandmethods.net/" target="_blank"> Objects + Methods lecture series</a></span></p>
+                    </div>
+                    <div class="filler">
+                    </div>
+                </div>
             </div>
 
-            <div class="item intro3">
-                <p class="bodytext">me graphic designing when i was 1</p>
-            </div>
-
-            <div class="item intro4">
-                <p class='title'>. ݁₊ ⊹ . ݁ Welcome to my portfolio! ݁ . ⊹ ₊ ݁. 
-                </p>
-            </div>
-
-            <div class="item intro5">
-                <img src="myimages/arrow.jpeg">
-            </div>
-
-            <div class="item intro6">
-                <img src="myimages/pfp-glow.gif">
-            </div>
-        
-        </div>
-
-        <div class="om">
-          <div class="item om1">
             <img src="myimages/S26_MollySoda_JenniferNguyen_Web.jpg">
-          </div>
 
-         <div class="item om2">
-            <p class="title">Molly Soda Lecture Poster</p>
-            <p class="bodytext">print and digital poster for vcuarts o+m lecture series</p>
+
+
+            <div class="imagecontainer">
+            <div class="stack">
+                <img src="myimages/photobooth.gif">
+                <img src="myimages/photobooth-arena/IMG_0571.jpg">
             </div>
-        <div class="item om3">
-            <img src="myimages/om-mollyosda-print.jpg">
-            </div>
-        </div>
+            <div class="hovertext">
+                 <div class="titlecontainer">
+                    <p class="title"><span>SECRET PHOTOBOOTH</span></p>
+                    </div>
 
-
-        <div class="photoboothcontainer">
-            <div class="item photobooth1">
-                <img src="myimages/photobooth-eianfriends.jpg">
-            </div>
-
-            <div class="item photobooth2">
-                <img src="myimages/bdayphotobooth 27.jpg">
-            </div>
-
-             <div class="item photobooth3">
-                <p class="title">Secret Photobooth</p>
-                <p class="bodytext">designed receipt and hand-coded website that captures <br> photos and automatically prints on thermal receipt paper</p>
+                    <div class="bodycontainer">
+                    <p class="bodytext"><span>Receipt printer photo booth with customizable website and receipt design</span>
+                    <br><br>
+                    <span>Photos from the <a href="https://www.are.na/" target="_blank">Are.na</a> book launch party <a href="https://www.are.na/are-na-editorial/are-na-annual-vol-8-launch-at-olivene" target="_blank">here</a></span>
+                    <br><br>
+                    <span>Video from the <a href="https://envelope.services/" target="_blank">Envelope Services</a> holiday party  <a href="https://www.instagram.com/reel/Dg0eNLBAiqs/" target="_blank">here</a></span>
+                    
+                    </p>
+                    </div>
             </div>
 
-            <div class="item photobooth4">
+
+
+            </div>
+            <img src="myimages/photobooth-arena/IMG_0409.JPG">
+            <img src="myimages/bdayphotobooth 27-1.png">
            
-                <iframe src="https://player.vimeo.com/video/1224492563?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" 
-                width="427" height="240" 
-                frameborder="0" 
-                allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
-                referrerpolicy="strict-origin-when-cross-origin" 
-                title="photobooth"></iframe>
-
+           
+           
+           
+           <div class="imagecontainer">
+            <img src="myimages/RJM/rejewelryflyer.gif">
+            <div class="hovertext">
+                <div class="titlecontainer">
+                    <p class="title"><span>REJEWELRY EXHIBITION FLYERS</span></p>
+                    </div>
+                    <div class="bodycontainer">
+                    <p class="bodytext"><span>Digital flyers for <a href="https://www.radicaljewelrymakeover.org/" target="_blank">Radical Jewelry Makeover</a>'s Rejewelry Exhibiton at Heidi Lowe Gallery and Baltimore Jewelry Center</span></p>
+                    
+                    </div>
+                    
+                </div>
             </div>
 
-            <div class="item photobooth5">
-                <img src="myimages/260630_receipt-photobooth.jpg">
+            <div class="stack rjm">
+            <img src="myimages/RJM/rejewelryflyer_purple.jpg">
+            <img src="myimages/RJM/rejewelryflyer-balti2.jpg">
             </div>
 
-        </div>
+            <div class="imagecontainer">
+            <img src="myimages/RJM/rjmbusinesscard.jpg">
+            <div class="hovertext">
+                 <div class="titlecontainer">
+                    <p class="title"><span>RJM BUSINESS CARD</span></p>
+                    </div>
 
-        <div class="rejewelry">
-            <div class ="item rejewelry1">
-                <img src="myimages/RJM/rejewelryflyer_purple.jpg">
+                    <div class="bodycontainer">
+                    <!-- <p class="bodytext"><span>Receipt printer photobooth with customizable website and receipt design. Used at Are.na book release party and Envelope Service's winter shop grand opening and holiday party.</span></p> -->
+                    </div>
+            </div>
             </div>
 
-            <div class ="item rejewelry2">
-                <img src="myimages/RJM/rejewelryflyer.gif">
+
+
+            <div class="imagecontainer">
+            <img src="myimages/2026_ink-glam_invites_03.jpg">
+            <div class="hovertext">
+                 <div class="titlecontainer">
+                    <p class="title"><span>RELEASE EVENT INVITATIONS</span></p>
+                    </div>
+
+                    <div class="bodycontainer">
+                    <p class="bodytext"><span>Risograph invitations placed in vellum envelopes with marquise rhinestone closure for Ink Magazine's "Glam" release event</span></p>
+                    </div>
+            </div>
             </div>
 
-            <div class="item rejewelry3">
-                <p class="title">The Rejewelry Exhibition Flyers</p>
-                <p class="bodytext">digital flyers</p>
-            </div>
 
-             <div class ="item rejewelry4">
-                <img src="myimages/RJM/rejewelryflyer-balti2.jpg">
-            </div>
-
+            <img src="myimages/glaminvitegif-crop.gif">
+            <img src="myimages/2026_ink-glam_invites_02.jpg">
+            <img src="myimages/2026_ink-glam_invites_04.jpg">
             
-        </div>
+            
+            
+            <div class="imagecontainer">
+            <img src="myimages/modelcall_flyergif.gif">
+            <div class="hovertext">
+                 <div class="titlecontainer">
+                    <p class="title"><span>MODEL CALL PROMO</span></p>
+                    </div>
 
-        <div class="aug">
-            <div class ="item aug1">
-                <img src="myimages/everythingwetexted_scans.gif">
+                    <div class="bodycontainer">
+                    <p class="bodytext"><span>Print and digital flyers for Ink Magazine's model call</span></p>
+                    </div>
+            </div>
             </div>
 
-            <div class="item aug2">
-                <p class="title">everything we texted about in august</p>
-                <p class="bodytext">booklet on girl talk</p>
-            </div>
-        </div>
+            <!-- <div class="stack rjm"> -->
+            <img style="border-style:solid; border-width:.5px;" src="myimages/modelcallsocials_final.jpg">
+            <img style="border-style:solid; border-width:.5px;" src="myimages/modelcallsocials_final2.jpg">
+            <!-- </div> -->
 
-        <div class="sept">
-            <div class ="item sept1">
-                <img src="myimages/flyerscan.jpg">
+
+            <div class="imagecontainer">
+            <img src="myimages/DSC02439insta 2.jpg">
+            <div class="hovertext">
+                 <div class="titlecontainer">
+                    <p class="title"><span>THANK YOU & BUSINESS CARD SET</span></p>
+                    </div>
+
+                    <div class="bodycontainer">
+                    <p class="bodytext"><span>Laser-cut metallic paper and vellum secured with 3mm grommets</span></p>
+                    </div>
+            </div>
             </div>
 
-            <div class="item sept2">
-                <p class="title">Installation Flyer</p>
-                <p class="bodytext">risograph flyer</p>
-            </div>
-        </div>        
+            <img src="myimages/2026_business-card.jpg">
+            <!-- <img src="myimages/2026_thank-you-card_cover.jpg"> -->
+            <img src="myimages/2026_thank-you-card_open.jpg">
+            
         
-        <div class="bday">
-            <div class ="item bday1">
+
+            <div class="imagecontainer">
+            <img src="myimages/lighters.jpg">
+            <div class="hovertext">
+                 <div class="titlecontainer">
+                    <p class="title"><span>CUSTOM LIGHTERS</span></p>
+                    </div>
+
+                    <div class="bodycontainer">
+                    <!-- <p class="bodytext"><span>Risograph invitations placed in vellum envelopes with marquise rhinestone closure for Ink Magazine's "Glam" release event</span></p> -->
+                    </div>
+            </div>
+            </div>
+
+
+            <div class="imagecontainer">
+            <img src="myimages/everythingwetexted_scans.gif">
+            <div class="hovertext">
+                 <div class="titlecontainer">
+                    <p class="title"><span>EVERYTHING WE TEXTED ABOUT</span></p>
+                    <p class="title"><span>IN AUGUST</span></p>
+                    </div>
+
+                    <div class="bodycontainer">
+                    <p class="bodytext"><span>Booklet on girl talk. Edition of 10</span><span style="opacity: 0;"> Risograph flyer  Risograph flyer  Risograph flyer  Risograph flyer  Risograph flyer</span><span style="opacity: 0;"> Risograph flyer  Risograph flyer  Risograph flyer  Risograph flyer  Risograph flyer</span></p>
+                    </div>
+            </div>
+            </div>
+
+
+            <div class="imagecontainer">
+            <img src="myimages/flyerscan.jpg">
+            <div class="hovertext">
+                 <div class="titlecontainer">
+                    <p class="title"><span>INSTALLATION FLYER</span></p>
+                    </div>
+
+                    <div class="bodycontainer">
+                    <p class="bodytext"><span>Risograph flyer</span><span style="opacity: 0;"> Risograph flyer  Risograph flyer  Risograph flyer  Risograph flyer  Risograph flyer</span><span style="opacity: 0;"> Risograph flyer  Risograph flyer  Risograph flyer  Risograph flyer  Risograph flyer</span></p>
+                    </div>
+            </div>
+            </div>
+
+            <!-- <img src="myimages/runwaybackdrop-small.gif"> -->
+            <div class="imagecontainer">
+                <img src="myimages/2025_rawe-horizon.gif">
+            <div class="hovertext">
+                <div class="titlecontainer">
+                    <p class="title"><span>RUNWAY BACKDROP</span></p>
+                </div>
+
+                <div class="bodycontainer">
+                    <p class="bodytext"><span>Runway backdrop for RAWE Models' sold-out runway show</span></p>
+                </div>
+            </div>
+            </div>
+    
+            <div class="imagecontainer">
+            <img src="myimages/ink-vday_mypage-cropped.jpg">
+            <div class="hovertext">
+                <div class="titlecontainer">
+                    <p class="title"><span>VALENTINE'S DAY PRINT</span></p>
+                </div>
+
+                <div class="bodycontainer">
+                    <p class="bodytext"><span>Risograph print</span><span style="opacity: 0;"> Risograph flyer  Risograph flyer  Risograph flyer  Risograph flyer  Risograph flyer</span><span style="opacity: 0;"> Risograph flyer  Risograph flyer  Risograph flyer  Risograph flyer  Risograph flyer</span></p>
+                </div>
+            </div>
+            </div>
+
+
+
+            <img src="">
+            <img src="">
+
+            <div class="imagecontainer">
+            <div class="stack bday">
+                <img src="myimages/jen22bday_final2.jpg">
+                <img src="myimages/jen22bday_gifslow.gif">
                 <img src="myimages/jen22bday_final2_invert.jpg">
             </div>
 
-            <div class ="item bday2">
-                <img src="myimages/jen22bday_gifslow.gif">
-            </div>
-           
-            <div class ="item bday3">
-                <img src="myimages/jen22bday_final2.jpg">
-            </div>
+            <div class="hovertext">
+                <div class="titlecontainer">
+                    <p class="title"><span>DIGITAL INVITES</span></p>
+                </div>
 
-            <!-- <div class="item bday2">
-                <p class="title">Installation Flyer</p>
-                <p class="bodytext">risograph flyer</p>
-            </div> -->
-        </div>   
-   
-        <div class="cardcontainer a">
-        
-            <div class="item a1">
-             <img src="myimages/2026_thank-you-card.jpg">
+                <div class="bodycontainer">
+                    <!-- <p class="bodytext"><span>Page in Ink Magazine's Valentine's Day zine</span></p> -->
+                </div>
             </div>
-               
-            <div class="item a2">
-             <img src="myimages/2026_thank-you-card_cover.jpg">
-            </div>  
-                
-            <div class="item a3">
-            <img src="myimages/2026_business-card.jpg">
-            </div>
-
-            <div class="item a4">
-             <img src="myimages/2026_business-card_back_redacted.jpg">
             </div>
             
-            <div class="item a5">
-            <img src="myimages/2026_thank-you-card_open.jpg">
+            <div class="imagecontainer">
+            <img src="myimages/2026_ink-glam_pins.jpg">
+            <div class="hovertext">
+                <div class="titlecontainer">
+                    <p class="title"><span>PIN DESIGNS</span></p>
+                </div>
+                <div class="bodycontainer">
+                    <p class="bodytext"><span>Pin designs for Ink Magazine's "Glam" issue</span></p>
+                </div>
+            </div>
             </div>
 
-            <div class="item a6">
-                <p class="title">Thank You Card and Business Card Set</p>
-                <p class="bodytext">laser-cut metallic paper and vellum secured <br> with 3mm grommets</p>
+
+            <div class="stack pin">
+            <img src="myimages/glam-pin-1.jpg">
+            <img src="myimages/glam-pin-2.jpg">
             </div>
-
-        </div>
-
-        <div class="bglaminvite">
-
-
-            <div class="item b1">
-                <img src="myimages/2026_ink-glam-invites.gif">
-            </div>
-
-              <div class="item b2">
-            <img src="myimages/2026_ink-glam_invites_02.jpg">
-            </div>
-
-             <div class="item b3">
-                  <img src="myimages/2026_ink-glam_invites_03.jpg">
-            </div>
-
-            <div class="item b4">
-                <img src="myimages/2026_ink-glam_invites_04.jpg">
-            </div>
-
-            <div class="item b5">
-                <p class="title">Ink Magazine Release Event Invitations</p>
-                <p class="bodytext">risograph invitations placed in vellum envelopes <br>with marquise rhinestone closure</p>
-            </div>
-
-            <div class="item b6">
-                <img src="myimages/2026_ink-glam_pins.jpg">
-            </div>
-
-            <div class="item b7">
-                <p class="title">Glam Pins</p>
-            </div>
-
-            <div class="item b8">
-                <img src="myimages/glam-pin-1.jpg">
-            </div>
-
-            <div class="item b9">
-                <img src="myimages/glam-pin-2.jpg">
-            </div>
-        </div>
-
-        <div class="ceverythingisglam">
-            <div class="item c1">
-                <img src="myimages/everythingisglamgif.gif">
-            </div>
-
-            <div class="item c2">
-                <img src="myimages/glamtitle_rgb.jpg">
-            </div>
-
-            <div class="item c3">
-                <p class="title">Everything is Glam</p>
-                <p class="bodytext">writing, photography, and hand-lettered title <br>created with loose glitter for my article in <br> Ink Magazine's "Glam" issue <br> <br>
-                layout by eva derryberry
-                </p>
-            </div>
-
-            <div class="item c4">
-                <img src="myimages/2026_ink-glam_riso_nail-polish_cropped.jpg">
-            </div>
-
-            <div class="item c5">
-                <p class="title">"Everything is Glam" Riso Print</p>
-            </div>
-
-            <div class="item c6 interactive">
-                <a href="https://issuu.com/vcustudentmedia/docs/ink_magazine_vol._18_issue_2_glam/13" target="_blank"> ･°˖✧ Click to read ✧˖°. </a>
-            </div>  
-    </div>
-
-    <div class="dbedazzle">
-        <div class="item d1">
-            <img src="myimages/2026_ink-glam_introbedazzle.gif">
-        </div>
-
-        <div class="item d2">
-            <img src="myimages/gem-assets/glamsections.png">
-        </div>
-
-        <div class="item d3">
-            <img src="myimages/gem-assets/tableofcontents_table of contents.png">
-        </div>
-
-        <div class="item d4 heart">
-            <img src="myimages/gem-assets/gemgraphics-06.png">
-        </div>
-
-        <div class="item d5">
-            <img src="myimages/gem-assets/gemgraphics-08.png">
-        </div>
-
-        <div class="item d6">
-            <img src="myimages/gem-assets/gemgraphics-09.png">
-        </div>
-
-        <div class="item d7">
-            <img src="myimages/gem-assets/gemgraphics-10.png">
-        </div>
-
-        <div class="item d8">
-            <img src="myimages/gem-assets/gemgraphics-12.png">
-        </div>
-
-        <div class="item d9">
-                <p class="title">Ink Magazine "Glam" Intro
-                <p class="bodytext">bedazzled type + assets for introduction pages  </p>
-        </div>
-    </div>
-
-    <div class="modelcall">
-        <div class="item modelcall1">
-            <img src="myimages/modelcallsocials_final.jpg">
-        </div>
-        <div class="item modelcall2">
-            <img src="myimages/modelcallsocials_final2.jpg">
-        </div>
-        <div class="item modelcall3">
-            <img src="myimages/modelcall_flyergif.gif">
-        </div>
-        <div class="item modelcall4">
-                <p class="title">Ink Magazine Model Call Flyer
-                <p class="bodytext">digital + physical flyers </p>
-        </div>
-    </div>
-
-    <div class="lighters">
-        <div class="item lighters1">
-            <img src="myimages/lighters.jpg">
-        </div>
-
-        <div class="item lighters2">
-            <p class="title">Custom Lighters</p>
-            <p class="bodytext"> 
-        </div>
-    </div>
-
-    <div class="erawerunway">
-        <div class="item e1">
-            <img src="myimages/2025_rawe-horizon.gif">
-        </div>
-
-        <div class="item e2">
-            <img src="myimages/runwaybackdrop-small.gif">
-        </div>
-
-        <div class="item e3">
-            <p class="title">"Horizon of Eternity" Runway Show</p>
-            <p class="bodytext">runway backdrop for RAWE Models'<br> sold-out runway show
-        </div>
-    </div>
-
-    <div class="fgirl">
-        <div class="item f1">
-            <img src="myimages/girloverview-small.jpg">
-        </div>
-
-        <div class="item f2">
-            <p class="title">
-                "Girl" Booklet
-            </p>
-        </div>
-
-        <div class="item f3">
-            <img src="myimages/girldiarygif.gif">
-        </div>
-
-        <div class="item f4">
-            <p class="title">
-                Girldiary.net
-            </p>
-            <p class="bodytext">
-                hand-coded website
-            </p>
-        </div>
-
-        <div class="item f5">
-            <img src="myimages/guidesinglepagegif.gif">
-        </div>
-
-         <div class="item f6 interactive">
-            <a href="https://girldiary.net/" target="_blank">. ݁⋆ ⊹ Click to visit⊹ ⋆ ݁. </a>
-        </div>
-
-    </div>
-    
-    <div class="gvday">
-        <div class="item g1">
-            <img src="myimages/ink-vday_mypage.jpg">
-        </div>
-        <div class="item g2">
-            <p class="title"> Valentine's Day Zine
-            </p>
-            <p class="bodytext">my page in a collaborative zine<br> for Ink Magazine</p>
-        </div>
-
-        <div class="item g3 interactive">
-            <p>₊˚⊹♡Hover to see full zine♡⊹˚₊</p>
-        </div>
-
-        <div class="item g4">
-            <img src="myimages/2026_ink-vday_gif.gif">
-        </div>
-
-    </div>
-
-    <div class="hinkcyber">
-        <div class="item h1">
-            <img src="myimages/ink-cyber_cover.jpg">
-        </div>
-
-        <div class="item h2">
-            <img src="myimages/womandownspread.png">
-        </div>
-
-        <div class="item h3">
-            <img src="myimages/ink-womandown_pagesgif.gif">
-        </div>
-
-        <div class="item h4">
-            <p class="title">Woman Down</p>
-            <p class="bodytext">photo manipulation and title typographic treatment for <br>"Woman Down" article in Ink Magazine's "Cyber" issue<br><br>layout by aisha virk</p>
-        </div>
-
-        <div class="item h5">
-            <p class="title">Ink Magazine "Cyber"</p>
-            <p class="bodytext">photo manipulation for front cover</p>
-        </div>
-
-        <div class="item h6">
             
-        </div>
-    </div> 
-
-    <div class="i500pb">
-        <div class="item i1">
-            <img src="myimages/500pb1.jpg">
-        </div>
-
-        <div class="item i2">
-            <img src="myimages/500pb3.JPG">
-        </div>
-
-        <div class="item i3">
-            <p class="title">Usernames as Heirlooms</p>
-            <p class="bodytext">500-page book</p>
-        </div>
 
 
+            
+            <div class="imagecontainer">
+            <img src="myimages/everythingisglamgif.gif">
+            <div class="hovertext">
+                <div class="titlecontainer">
+                    <p class="title"><span>EVERYTHING IS GLAM</span></p>
+                </div>
+
+                <div class="bodycontainer">
+                    <p class="bodytext"><span>Writing, photography, and hand-lettered title created with loose glitter for my article in Ink Magazine's "Glam" issue.</span> <br> <br>
+                        <span>Layout by <a href="https://evaderryberry-portfolio.cargo.site/" target="_blank">Eva Derryberry</a></span></p>
+                </div>
+            </div>
+            </div>
+
+            <img src="myimages/glamtitle_rgb.jpg">
+
+            <div class="imagecontainer">
+            <img src="myimages/nailpollishweave.jpg">
+            <div class="hovertext">
+                <div class="titlecontainer">
+                    <p class="title"><span>RISOGRAPH PRINT</span></p>
+                </div>
+
+                <div class="bodycontainer">
+                    <!-- <p class="bodytext"><span>Page in Ink Magazine's Valentine's Day zine</span></p> -->
+                </div>
+            </div>
+            </div>
+
+
+
+
+
+
+            <img src="">
 
     </div>
-
-
-    <div class="jsuperstar">
-        <div class="item j1">
-            <img src="myimages/rawesuperstar.gif">
-        </div>
-
-        <div class="item j2">
-            <p class="title">Superstars Campaign</p>
-            <p class="bodytext">mockup magazine designs for RAWE Models'<br> "Superstars" campaign photoshoot</p>
-        </div>
-
-
+    <div class="bottom">
+        <p><a href="mailto:jenniferphuongn@gmail.com">email</a></p>
     </div>
 
-
-
-
-
-
-
-
-
-
-
-
-    <div class="end">
-        <div class="item end1">
-        <p> . ݁₊ ⊹ . ݁thank you for visiting &lt;3 see you soon݁ . ⊹ ₊ ݁.  </p> 
-        </div>
-        <div class="item end2">
-            <p>The End</p>
-        </div>
-        <div class="item end3">
-            <p>(for now)</p>
-        </div>
-    </div>
-    
-
-    
+<div class="line3"></div>
+<div class="line4"></div>
 </div>
 
-<div class="email">
-        <div class="emailin">
-        <p><a href="mailto:jenniferphuongn@gmail.com">email</a></p>
-        </div>
-    </div>
 
 
 
 
-    
+
+
+
 
 
 
     </body>
-<script src="jquery-3.7.1.min.js"></script>
-
-<!-- <script src='jquery.mousewheel.min.js'></script> -->
-
-<script src="main.js"></script>
 
 </html>
