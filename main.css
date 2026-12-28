@@ -13,6 +13,8 @@ html, body {
     height: 100dvh;
     display: flex;
     flex-direction: column;
+        overflow-y: hidden;
+
 }
 
 .top {
@@ -46,7 +48,7 @@ html, body {
     width: 100vw;
     background-color: black;
     height: .5px;
-    bottom: 55px;
+    bottom: 70px;
     z-index: 2;
 
 }
@@ -56,7 +58,7 @@ html, body {
     width: 100vw;
     background-color: black;
     height: .5px;
-    bottom: 30px;
+    bottom: 45px;
     z-index: 4;
 
 }
@@ -286,6 +288,23 @@ html, body {
 a:hover {
     font-style: italic;
 }
+
+
+.name {
+    font-family: ballet;
+    text-box: trim-both cap alphabetic;
+    letter-spacing: normal;
+    scale: 2 1;
+    margin-left: 1.9em;
+    margin-bottom: .4em;
+    -webkit-text-stroke: .035em white;
+    stroke-linejoin: round;
+    paint-order: stroke fill
+}
+
+
+
+
 
 @media (max-width: 500px) {
     .top {
